@@ -9,7 +9,7 @@ A Python tool that extracts exam questions and answers from PDFs, and a Windows 
 - **Over 25,000 questions** extracted together with their answers
 - **Topic analysis** shows which topics cost you the most questions
 
-**Built with:** Python, TypeScript, React, Electron
+**Built with:** Python, TypeScript, React, Electron\
 **Made in:** November 2026
 
 The questions come from copyrighted books, so neither they nor the code are shared here.
